@@ -1,15 +1,15 @@
 O aplicativo FLISOL pode ser customizado seguindo os seguintes passos:
 
-* ** Personalização do banco de dados**
+* **Personalização do banco de dados**
 
 
-* ** Personalização do local sede do evento**
+* **Personalização do local sede do evento**
 
 
-* ** Personalização das imagens dos apoiadores**
+* **Personalização das imagens dos apoiadores**
 
 
-* ** Personalização de palavras-chave**
+* **Personalização de palavras-chave**
 
 
-* ** Personalização completa (opcional)**
+* **Personalização completa (opcional)**
