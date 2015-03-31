@@ -1,1 +1,1 @@
-<!-- screenshots -->
+![localizacao](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/sceenshot_localizacao.png)
