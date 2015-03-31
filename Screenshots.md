@@ -1,4 +1,4 @@
-** Principal **
+**Principal**
 ![principal](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/screenshot_dashboard.png)
 
 ***
