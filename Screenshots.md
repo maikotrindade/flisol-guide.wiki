@@ -14,20 +14,20 @@ O aplicativo faz a listagem de palestras e minicursos separadamente, é possíve
 ***
 **Install Fest**
 <p>
-em breve
+Apresentação da lista de softwares livres disponibilizados para instalação, cada ano possui sua própria lista. Mas apenas são mostrados os softwares da edição iminente. 
 </p>
 ![installFest](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/screenshot_installFest.png)
 
 ***
-**Sobre**
-<p>
-em breve
-</p>
-![Sobre](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/screenshot_sobre.png)
-
-***
 **Localização**
 <p>
-em breve
+O aplicativo disponibiliza um mapa da localização do evento através da API do Google Maps. 
 </p>
 ![Localizacao](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/screenshot_localizacao.png)
+
+***
+**Sobre**
+<p>
+Informações diversas sobre o FLISOL e o aplicativo livre. 
+</p>
+![Sobre](http://flisolsaocarlos.net.br/wp-content/aplicativo-flisol/screenshot_sobre.png)
