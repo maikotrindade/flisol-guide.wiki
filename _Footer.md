@@ -1,0 +1,2 @@
+### "O conhecimento é a única fonte tanto para o amor como para os princípios da liberdade humana"
+_por Daniel Webster_
